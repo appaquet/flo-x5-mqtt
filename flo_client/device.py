@@ -182,14 +182,7 @@ class FloX5Device:
         if station is None:
             return None
 
-        try:
-            station_id = self.client.station_id(station)
-        except Exception:
-            station_id = (
-                station.get("chargingStationUid") or station["information"]["id"]
-            )
-
-        return self.client.get_session_by_id(station_id)
+        return self.client.get_session_by_id(self.client.station_id(station))
 
     def _save_last_session_id(self, session_id: str) -> None:
         with open("./" + DATA_FOLDER + "/last-session", "w") as f:

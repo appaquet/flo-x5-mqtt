@@ -6,7 +6,6 @@ DATA_FOLDER = "data"
 
 # Base URL for API requests.
 BASE_URL = "https://emobility.flo.ca"
-STATIONS_URL = BASE_URL + "/v3.0/user/stations"
 SESSIONS_URL = BASE_URL + "/v3.0/user/sessions"
 HOMESTATION_URL_V31 = BASE_URL + "/v3.1/homestation"
 SESSIONS_URL_V31 = BASE_URL + "/v3.1/user/sessions"
@@ -20,8 +19,6 @@ IDP_AUTHORIZE_URL = IDP_BASE_URL + "/authorize"
 IDP_TOKEN_URL = IDP_BASE_URL + "/token"
 
 SCOPE = "eMobility:all"
-
-REFRESH_DELAY_SECS = 60
 
 # Status constants
 STATUS_KEY = "status"
